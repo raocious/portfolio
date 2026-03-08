@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@font-face {
+    font-family: 'font1';
+    src: url(file.woff2);
+}
+@font-face {
+    font-family: 'font2';
+    src: url(file2.woff2);
+}
+@font-face {
+    font-family: 'font3';
+    src: url(file3.woff2);
+}
+
+.rotateText{
+    transform-origin: 100% 70%;
+}
+#quote{
+    perspective: 1000px;
+}
+
+body{
+    height: 10000px;
+}
+html {
+  scroll-behavior: smooth;
+}
